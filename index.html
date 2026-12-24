@@ -1,30 +1,129 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sanjay Character AI</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SANJAY CREATE AI</title>
 <style>
-:root{--bg:#090b18;--panel:#14182c;--muted:#aab1ca;--purple:#8b5cf6;--cyan:#22d3ee}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#29205b 0,transparent 34%),var(--bg);color:#f7f7ff;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
-.wrap{max-width:980px;margin:auto;padding:26px 18px 50px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.logo{font-weight:900;letter-spacing:.5px;font-size:22px}.logo span{color:#b69aff}.pill{border:1px solid #51427f;background:#211b3c;padding:8px 13px;border-radius:30px;color:#ded5ff;font-size:13px}
-.hero{text-align:center;padding:48px 10px 30px}.eyebrow{color:#a99aff;font-weight:700;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:12px 0}.grad{background:linear-gradient(90deg,#c4b5fd,#67e8f9);-webkit-background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:620px;margin:0 auto 22px}
-.btn{border:0;border-radius:12px;padding:12px 18px;background:linear-gradient(100deg,var(--purple),#4f46e5);color:white;font-weight:750;cursor:pointer}.btn.secondary{background:#242943;border:1px solid #414968}.btn:focus{outline:2px solid var(--cyan);outline-offset:3px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin:20px 0}.card{background:linear-gradient(150deg,#191e38,#111528);border:1px solid #303653;border-radius:18px;padding:20px}.card h2{font-size:19px;margin:0 0 7px}.price{font-size:34px;font-weight:900;margin:12px 0 2px}.sub{color:var(--muted);font-size:13px}.card ul{padding-left:19px;color:#d5d9eb;line-height:1.9;font-size:14px}.featured{border-color:#8b5cf6;box-shadow:0 0 26px #8b5cf622}.tag{display:inline-block;background:#302454;color:#d9c9ff;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:800}
-section{margin-top:28px}h3{font-size:21px}.notice{background:#191b2d;border:1px solid #3a3e5c;border-radius:14px;padding:15px;color:#c4c9dc;font-size:13px;line-height:1.6}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.step{padding:15px;border-radius:14px;background:#13182b;border:1px solid #2c3451}.num{color:#9b87ff;font-weight:900;font-size:12px}.step b{display:block;margin:6px 0}.footer{text-align:center;color:#828aa7;font-size:12px;margin-top:35px}
-</style></head>
-<body><main class="wrap">
-<header class="top"><div class="logo">✦ SANJAY <span>CHARACTER AI</span></div><div class="pill">AI VIDEO CREATOR</div></header>
-<div class="hero"><div class="eyebrow">CREATE • IMAGINE • SHARE</div><h1>आपका आइडिया, <span class="grad">आपका AI वीडियो</span></h1><p>अपने पसंदीदा कैरेक्टर के साथ छोटे और लंबे AI वीडियो बनाने का आसान प्लेटफ़ॉर्म।</p><button class="btn" onclick="document.getElementById('plans').scrollIntoView({behavior:'smooth'})">वीडियो प्लान देखें ↓</button></div>
-<section><div class="notice"><b>🎁 नए यूज़र का स्वागत:</b> Gmail से अकाउंट बनाने के बाद पहले 5 वीडियो मुफ्त। (यह अभी डिजाइन प्रीव्यू है; असली लॉगिन और वीडियो जनरेशन जोड़ना बाकी है।)</div></section>
-<section id="plans"><h3>अपने लिए वीडियो प्लान चुनें</h3><div class="grid">
-<article class="card"><span class="tag">WELCOME GIFT</span><h2>Free Starter</h2><div class="price">₹0</div><div class="sub">पहले 5 वीडियो</div><ul><li>नए यूज़र के लिए</li><li>8 सेकंड वीडियो</li><li>Gmail अकाउंट की जरूरत</li></ul><button class="btn secondary" onclick="alert('डेमो: Gmail लॉगिन अभी जोड़ा जाना बाकी है।')">Gmail से शुरू करें</button></article>
-<article class="card featured"><span class="tag">POPULAR</span><h2>8 सेकंड वीडियो</h2><div class="price">₹50</div><div class="sub">5 वीडियो का पैक</div><ul><li>5 वीडियो क्रेडिट</li><li>तेज़ छोटे क्लिप</li><li>My Videos में सेव</li></ul><button class="btn" onclick="alert('पेमेंट अभी चालू नहीं है। पहले सुरक्षित पेमेंट और AI सर्विस जोड़ी जाएगी।')">प्लान चुनें</button></article>
-<article class="card"><span class="tag">MEDIUM CLIPS</span><h2>30 सेकंड वीडियो</h2><div class="price">₹99</div><div class="sub">3 वीडियो का पैक</div><ul><li>3 वीडियो क्रेडिट</li><li>लंबे सीन</li><li>My Videos में सेव</li></ul><button class="btn secondary" onclick="alert('पेमेंट अभी चालू नहीं है।')">प्लान चुनें</button></article>
-<article class="card"><span class="tag">LONG VIDEO</span><h2>1 मिनट वीडियो</h2><div class="price">₹199</div><div class="sub">2 वीडियो का पैक</div><ul><li>2 वीडियो क्रेडिट</li><li>लंबा AI वीडियो</li><li>My Videos में सेव</li></ul><button class="btn secondary" onclick="alert('पेमेंट अभी चालू नहीं है।')">प्लान चुनें</button></article>
-</div></section>
-<section><h3>कैसे काम करेगा?</h3><div class="steps"><div class="step"><div class="num">STEP 01</div><b>Gmail Login</b><span class="sub">सुरक्षित अकाउंट से लॉगिन।</span></div><div class="step"><div class="num">STEP 02</div><b>5 Free Credits</b><span class="sub">पहले पाँच वीडियो मुफ्त मिलेंगे।</span></div><div class="step"><div class="num">STEP 03</div><b>प्लान चुनें</b><span class="sub">8 सेकंड, 30 सेकंड या 1 मिनट।</span></div><div class="step"><div class="num">STEP 04</div><b>वीडियो बनाएँ</b><span class="sub">AI वीडियो सर्विस जुड़ने के बाद जनरेशन होगा।</span></div></div></section><section>
-<h3>पेमेंट QR कोड</h3>
-<img src="tadvi_sanjay_upi_qr-2.png" alt="Payment QR Code" width="250">
-<section class="notice"><b>महत्वपूर्ण:</b> यह अभी वेबसाइट का फ्रंटएंड प्रोटोटाइप है। Gmail OAuth, असली AI वीडियो API, डेटाबेस, क्रेडिट नियंत्रण और पेमेंट गेटवे अभी जुड़े नहीं हैं। QR कोड या पेमेंट चालू करने से पहले किसी अभिभावक/वयस्क की मदद से पेमेंट प्रदाता और खर्च की शर्तें जाँचें।</section>
-<div class="footer">© Sanjay Character AI • Website concept preview</div></main></body></html>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#100d25;
+color:#fff;
+font-family:Arial,sans-serif;
+text-align:center;
+}
+header{background:#21164b;padding:25px 10px}
+h1{color:#d9a7ff}
+main{max-width:650px;margin:auto;padding:15px}
+.card{
+background:#211a40;
+padding:20px;
+margin:16px 0;
+border-radius:15px;
+border:1px solid #57417c;
+}
+input,textarea{
+width:100%;
+padding:13px;
+margin:10px 0;
+border-radius:8px;
+border:0;
+}
+button{
+background:#a855f7;
+color:white;
+border:0;
+padding:13px 20px;
+border-radius:9px;
+font-size:16px;
+margin:8px;
+}
+.price{font-size:28px;color:#e5b4ff}
+img{max-width:100%;border-radius:12px}
+small{color:#c9c2dc}
+</style>
+</head>
+<body>
+
+<header>
+<h1>SANJAY CREATE AI</h1>
+<p>AI PHOTO AND VIDEO CREATOR</p>
+</header>
+
+<main>
+
+<div class="card">
+<h2>🎁 पहले 5 वीडियो मुफ्त</h2>
+<p>अपना AI क्रिएशन शुरू करें।</p>
+</div>
+
+<div class="card">
+<h2>📸 AI PHOTO CREATOR</h2>
+<p>अपनी फोटो अपलोड करें।</p>
+<input type="file" id="photo" accept="image/*">
+<textarea placeholder="कैसी फोटो बनानी है?" id="photoText"></textarea>
+<img id="photoPreview" style="display:none">
+<button onclick="showPhoto()">फोटो देखें</button>
+<button onclick="notReady()">AI फोटो बनाएं</button>
+</div>
+
+<div class="card">
+<h2>🎬 AI VIDEO CREATOR</h2>
+<p>अपनी फोटो चुनें और वीडियो का विवरण लिखें।</p>
+<input type="file" id="videoPhoto" accept="image/*">
+<textarea id="videoText" placeholder="कैसा वीडियो बनाना है?"></textarea>
+<button onclick="notReady()">AI वीडियो बनाएं</button>
+</div>
+
+<div class="card">
+<h2>💳 VIDEO PLANS</h2>
+<h3>Free Starter</h3>
+<div class="price">₹0</div>
+<p>पहले 5 वीडियो मुफ्त</p>
+<hr>
+<h3>8 सेकंड वीडियो</h3>
+<div class="price">₹50</div>
+<hr>
+<h3>30 सेकंड वीडियो</h3>
+<div class="price">₹100</div>
+<hr>
+<h3>1 मिनट वीडियो</h3>
+<div class="price">₹199</div>
+<p><small>पेमेंट और प्लान एक्टिवेशन अभी कनेक्ट करना बाकी है।</small></p>
+</div>
+
+<div class="card">
+<h2>📲 UPI PAYMENT QR</h2>
+<img src="tadvi_sanjay_upi_qr-2.png" alt="Payment QR Code">
+<p>पेमेंट के लिए QR कोड स्कैन करें।</p>
+<small>ऑटोमैटिक पेमेंट पुष्टि अभी कनेक्ट नहीं है।</small>
+</div>
+
+<div class="card">
+<h3>हमारी वेबसाइट</h3>
+<p>SANJAY CREATE AI</p>
+<small>AI सर्विस और पेमेंट सिस्टम जोड़ना बाकी है।</small>
+</div>
+
+</main>
+
+<script>
+function showPhoto(){
+const file=document.getElementById("photo").files[0];
+if(!file){
+alert("पहले फोटो चुनें");
+return;
+}
+const preview=document.getElementById("photoPreview");
+preview.src=URL.createObjectURL(file);
+preview.style.display="block";
+}
+function notReady(){
+alert("AI जनरेशन सर्विस अभी कनेक्ट नहीं है।");
+}
+</script>
+
+</body>
+</html>
